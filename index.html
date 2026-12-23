@@ -38,38 +38,21 @@
         .project-link { white-space: nowrap; color: var(--accent); font-size: 13px; font-weight: 600; }
         footer { display: flex; justify-content: space-between; gap: 20px; padding: 25px 0 35px; border-top: 1px solid var(--line); color: #798b8b; font-size: 12px; }
         @media (max-width: 700px) { .wrap { width: min(100% - 36px, 1000px); } .topbar { align-items: flex-start; } nav { gap: 14px; } .hero { grid-template-columns: 1fr; gap: 32px; padding: 52px 0; } .identity { min-height: 180px; } .section { grid-template-columns: 1fr; gap: 18px; padding: 34px 0; } .project { flex-direction: column; gap: 14px; } }
-    </style>
+    :root { --ink: #111; --muted: #111; --accent: #111; --line: #bbb; --paper: #fff; } body { font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif; color: #111; background: #fff; } h1, h2, h3, .brand, nav, .button { font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif; } .section-copy { color: #111; } .identity, .mark, img, picture, svg { display: none !important; } .hero { grid-template-columns: 1fr; } .button, .button:hover { color: #111; background: #fff; border-color: #111; border-radius: 0; } a:hover { text-decoration: underline; }
+</style>
 </head>
 <body>
     <div class="wrap">
-        <header class="topbar">
-            <a class="brand" href="#top"><span class="mark">CZ</span><span>Changwen Zhao</span></a>
-            <nav aria-label="主导航"><a href="#about">About</a><a href="#projects">Projects</a><a href="https://github.com/GuguViolet89">GitHub ↗</a></nav>
-        </header>
-        <main id="top">
-            <section class="hero" aria-labelledby="name">
-                <div>
-                    <div class="eyebrow">Personal homepage · Tongji University</div>
-                    <h1 id="name">Changwen Zhao</h1>
-                    <p class="role">同济大学 · 软件工程</p>
-                    <p class="intro">我是同济大学计算机科学与技术学院软件工程系的学生。这里记录我的学习与项目。</p>
-                    <a class="button" href="https://github.com/GuguViolet89">GitHub <span aria-hidden="true">↗</span></a>
-                </div>
-                <div class="identity" aria-hidden="true"><div class="monogram">CZ</div><div class="identity-caption">TONGJI UNIVERSITY<br>SOFTWARE ENGINEERING</div></div>
-            </section>
-            <section class="section" id="about">
-                <div><div class="section-label">01 / About</div><h2>关于我</h2></div>
-                <p class="section-copy"><strong>同济大学</strong><br>计算机科学与技术学院 · 软件工程系<br>学生</p>
-            </section>
-            <section class="section" id="projects">
-                <div><div class="section-label">02 / Projects</div><h2>项目</h2></div>
-                <article class="project">
-                    <div><span class="tag">2026 · 课程项目</span><h3>OS_design</h3><p>同济大学 2026 年暑假操作系统课程设计小学期项目。</p></div>
-                    <a class="project-link" href="https://github.com/GuguViolet89/OS_design">查看仓库 ↗</a>
-                </article>
-            </section>
+    <header class="topbar"><a class="brand" href="#top"><span class="mark">CZ</span><span>Changwen Zhao</span></a><nav aria-label="主导航"><a href="#about">About</a><a href="#research">Research</a><a href="#manuscripts">Manuscripts</a><a href="#projects">Projects</a><a href="https://github.com/GuguViolet89">GitHub</a></nav></header>
+    <main id="top">
+        <section class="hero" aria-labelledby="name"><div><div class="eyebrow">Personal homepage · Tongji University</div><h1 id="name">Changwen Zhao</h1><p class="role">同济大学 · 软件工程</p><p class="intro">软件工程本科生，关注可靠 AI 智能体、城市表示学习与高效自主系统。</p><a class="button" href="https://github.com/GuguViolet89">GitHub <span aria-hidden="true">↗</span></a></div><div class="identity" aria-hidden="true"><div class="monogram">CZ</div><div class="identity-caption">TONGJI UNIVERSITY<br>SOFTWARE ENGINEERING</div></div></section>
+        <section class="section" id="about"><div><div class="section-label">01 / About</div><h2>关于我</h2></div><div class="section-copy"><p>我在同济大学计算机科学与技术学院攻读软件工程本科，预计于 2028 年毕业。</p><p>研究兴趣包括可靠 AI 智能体、城市表示学习和高效自主系统。</p></div></section>
+        <section class="section" id="research"><div><div class="section-label">02 / Research</div><h2>研究经历</h2></div><div class="section-copy"><article><span class="tag">2025 — PRESENT</span><h3>城市智能与可靠出行智能体</h3><p>研究面向约束的出行智能体，并参与城市表示预训练研究。</p></article><article><span class="tag">2025 — PRESENT</span><h3>自动程序修复与补丁评估</h3><p>研究大模型生成补丁的细粒度评估，结合行为约束、经独立验证的反例与标注数据集。</p></article><article><span class="tag">2025 — PRESENT</span><h3>民用无人机控制的 FPGA 加速</h3><p>研究面向激光规避的强化学习策略 FPGA 加速，关注低延迟控制。</p></article></div></section>
+        <section class="section" id="manuscripts"><div><div class="section-label">03 / Manuscripts</div><h2>论文稿件</h2></div><div class="section-copy"><article><span class="tag">SUBMITTED</span><h3>ConRoute: Making Web-Based Mobility Agents Follow Your Preferences</h3><p>Submitted to The Web Conference 2027 (Long Papers).</p></article><article><span class="tag">ACCEPTED</span><h3>Hierarchical Urban Representation Pretraining from Large-Scale Geospatial Data</h3><p>Accepted to ICLR 2027.</p></article></div></section>
+        <section class="section" id="projects"><div><div class="section-label">04 / Projects</div><h2>项目</h2></div><article class="project"><div><span class="tag">2026 · 课程项目</span><h3>OS_design</h3><p>同济大学 2026 年暑假操作系统课程设计小型项目。</p></div><a class="project-link" href="https://github.com/GuguViolet89/OS_design">查看仓库 ↗</a></article></section>
+        <section class="section" id="awards"><div><div class="section-label">05 / Honors</div><h2>荣誉</h2></div><div class="section-copy"><p>同济大学一等奖学金 · 2024–2025<br>同济大学社会活动奖学金 · 2024–2025</p></div></section>
         </main>
         <footer><span>© Changwen Zhao</span><a href="#top">返回顶部 ↑</a></footer>
-    </div>
-</body>
-</html>
+        </div>
+    </body>
+</html>>
